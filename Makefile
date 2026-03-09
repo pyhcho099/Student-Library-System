@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c99
 TARGET = library
-SRCS = main.c books.c students.c borrows.c fileio.c menus.c
+SRCS = main.c books.c students.c borrows.c fileio.c menus.c tui.c
 
 all: $(TARGET)
 
